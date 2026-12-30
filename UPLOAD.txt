@@ -1,0 +1,21 @@
+SRT-DOCTOR KO GITHUB AUR NPM PAR DAALNA   (ye file GitHub par nahi jati)
+
+GITHUB
+1. GitHub Desktop > File > Add local repository > "srt-doctor" folder > "create a repository"
+   Name: srt-doctor   Git ignore: None   License: None
+2. Publish repository. "Keep this code private" ka tick HATAO.
+3. Actions tab mein tests green hone do.
+
+NPM
+1. package.json mein "license" ke neeche ye line daalo (USERNAME apna), phir commit + push:
+   "repository": "github:USERNAME/srt-doctor",
+2. Is folder mein PowerShell kholo:
+   npm login
+   npm publish
+3. Kisi doosre folder mein test:
+   npx --yes srt-doctor --version
+
+NAYA VERSION: CHANGELOG.md likho, commit karo, phir:
+   npm version patch
+   npm publish
+   aur GitHub Desktop se Push.

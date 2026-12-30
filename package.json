@@ -1,0 +1,14 @@
+{
+  "name": "srt-doctor",
+  "version": "1.0.0",
+  "description": "Check, fix, split, wrap, merge, shift and convert SRT and WebVTT subtitles. Made for Whisper, CapCut and automated video pipelines. Zero dependencies.",
+  "license": "MIT",
+  "type": "module",
+  "bin": { "srt-doctor": "src/cli.js" },
+  "exports": { ".": { "types": "./src/index.d.ts", "default": "./src/index.js" }, "./package.json": "./package.json" },
+  "types": "./src/index.d.ts",
+  "files": ["src/"],
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=18.3" },
+  "keywords": ["srt", "subtitles", "subtitle", "captions", "vtt", "webvtt", "whisper", "capcut", "ffmpeg", "shorts", "transcription", "cli", "fix", "validator"]
+}
